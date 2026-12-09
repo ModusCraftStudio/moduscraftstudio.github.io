@@ -969,25 +969,17 @@
     }
     .card-toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-    /* Protected Demo Watermark & Expiry Lock */
+    /* Clean Luxury Showcase Demo Mode */
     
-      .demo-wm {
-        position: fixed; inset: 0; z-index: 95; pointer-events: none; overflow: hidden;
-        opacity: 0.22; display: grid; grid-template-columns: repeat(3, 1fr); gap: 52px;
-        transform: rotate(-26deg) scale(1.35);
+      .demo-showcase-pill {
+        position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%);
+        z-index: 70; pointer-events: none;
+        padding: 6px 14px; border-radius: 999px;
+        background: rgba(18, 12, 8, 0.88); border: 1.2px solid var(--accent, #d4af37);
+        color: #f6df98; font-family: 'Cinzel', serif; font-size: 9.5px; font-weight: 700;
+        letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
       }
-      .demo-wm span { font-family: 'Cinzel', serif; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; color: var(--primary); white-space: nowrap; }
-      body.capture-blur #inviteShell {
-        filter: blur(22px) brightness(0.85) !important;
-        transition: filter 0.08s ease;
-      }
-      .capture-shield-banner {
-        position: fixed; inset: 0; z-index: 105; display: none;
-        align-items: center; justify-content: center; padding: 20px;
-        background: rgba(15, 10, 6, 0.72); color: #fff8e2; text-align: center;
-        pointer-events: auto;
-      }
-      body.capture-blur .capture-shield-banner { display: flex; }
       .demo-expired {
         position: fixed; inset: 0; z-index: 110; display: none;
         align-items: center; justify-content: center; padding: 24px;
@@ -1002,20 +994,12 @@
 </head>
 <body class="">
   
-    <div class="demo-wm"><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span><span>PREVIEW DEMO • DO NOT COPY • ModusCraftStudio</span></div>
-    <div id="captureShieldBanner" class="capture-shield-banner">
-      <div style="max-width:320px;padding:24px;border-radius:22px;border:1.5px solid var(--accent);background:#1b120b;box-shadow:0 20px 50px rgba(0,0,0,0.65);">
-        <div style="font-size:26px;margin-bottom:6px;">🔒</div>
-        <h3 class="font-cinzel" style="margin:0 0 6px;color:#fae6a2;font-size:14px;">Screen Capture Protected</h3>
-        <p style="font-size:12px;opacity:0.9;margin:0 0 14px;line-height:1.5;">Screenshots &amp; screen recording are disabled on Demo Previews. Tap anywhere to resume viewing.</p>
-        <button type="button" class="royal-btn" onclick="document.body.classList.remove('capture-blur')">Resume Preview</button>
-      </div>
-    </div>
+    <div class="demo-showcase-pill">✦ Live Showcase Demo • ModusCraftStudio ✦</div>
     <div id="demoExpiredOverlay" class="demo-expired">
       <div style="max-width:340px;padding:28px;border-radius:24px;border:1.5px solid var(--accent);background:#1b120b;">
         <h2 class="font-cinzel" style="margin:0 0 8px;color:#fae3a2;">Demo Preview Expired</h2>
         <p style="font-size:12.5px;opacity:0.88;margin:0 0 18px;">This protected preview link has expired. Contact ModusCraftStudio to unlock your clean final invitation.</p>
-        <a class="royal-btn" target="_blank" rel="noopener noreferrer" href="https://wa.me/923001234567?text=Hello!%20I%20would%20like%20to%20unlock%20my%20final%20wedding%20invitation%20card%20from%20ModusCraftStudio.">Contact Studio on WhatsApp</a>
+        <a class="royal-btn" target="_blank" rel="noopener noreferrer" href="https://wa.me/923076649600?text=Hello!%20I%20would%20like%20to%20unlock%20my%20final%20wedding%20invitation%20card%20from%20ModusCraftStudio.">Contact Studio on WhatsApp</a>
       </div>
     </div>
   
@@ -1432,7 +1416,7 @@
 
           
             <footer class="brand-footer">
-              Crafted with ♥ by <a id="liveBrandFooterLink" target="_blank" rel="noopener noreferrer" href="https://wa.me/923001234567?text=Hello%20ModusCraftStudio!%20I%20saw%20your%20digital%20wedding%20invitation%20and%20would%20like%20to%20order%20one.">ModusCraftStudio • Order Yours on WhatsApp</a>
+              Crafted with ♥ by <a id="liveBrandFooterLink" target="_blank" rel="noopener noreferrer" href="https://wa.me/923076649600?text=Hello%20ModusCraftStudio!%20I%20saw%20your%20digital%20wedding%20invitation%20and%20would%20like%20to%20order%20one.">ModusCraftStudio • Order Yours on WhatsApp</a>
             </footer>
           
         </section>
@@ -1484,7 +1468,7 @@
       const IS_PREVIEW = false;
       const RESTORE_SCROLL_Y = 0;
       const RESTORE_UNLOCKED = false;
-      const EXPIRES_AT = 1796111522935;
+      const EXPIRES_AT = 0;
       const HARP_ON = false;
       const GATE_MODE = 'video';
       const ANYWHERE_TAP = true;
@@ -1864,34 +1848,13 @@
         t._t = setTimeout(() => t.classList.remove('show'), 2600);
       }
 
-      /* 1. Demo Anti-Copy, Anti-Screenshot Blur Shield & Expiry Timer */
+      /* 1. Demo Clean Anti-Copy Protection & Expiry Timer */
       if (IS_DEMO) {
-        function triggerCaptureBlur() { document.body.classList.add('capture-blur'); }
-        function clearCaptureBlur() { document.body.classList.remove('capture-blur'); }
         document.addEventListener('contextmenu', e => e.preventDefault());
-        document.addEventListener('keyup', e => {
-          if (e.key === 'PrintScreen' || e.keyCode === 44) {
-            triggerCaptureBlur();
-            try { navigator.clipboard && navigator.clipboard.writeText(''); } catch (err) {}
-          }
-        });
         document.addEventListener('keydown', e => {
-          if (
-            e.key === 'PrintScreen' || e.keyCode === 44 ||
-            (e.metaKey && e.shiftKey && ['s','S','3','4','5'].includes(e.key)) ||
-            (e.ctrlKey && e.shiftKey && ['s','S','I','i','J','j'].includes(e.key))
-          ) {
-            triggerCaptureBlur();
-            e.preventDefault();
-          }
           if (e.key === 'F12' || (e.ctrlKey && ['u','U','s','S','c','C','p','P'].includes(e.key))) {
             e.preventDefault();
           }
-        });
-        window.addEventListener('blur', triggerCaptureBlur);
-        window.addEventListener('focus', () => setTimeout(clearCaptureBlur, 350));
-        document.addEventListener('visibilitychange', () => {
-          if (document.hidden) triggerCaptureBlur();
         });
         if (EXPIRES_AT > 0 && Date.now() > EXPIRES_AT) {
           const exp = document.getElementById('demoExpiredOverlay');
@@ -2042,7 +2005,7 @@
         sendSongToStudioBtn.addEventListener('click', () => {
           const songLabel = selectedCustomerSongName || 'my chosen wedding song';
           const msg = encodeURIComponent('Hello ModusCraftStudio! I selected "' + songLabel + '" for Victoria & Oliver card — please publish it on our link.');
-          window.open('https://wa.me/923001234567?text=' + msg, '_blank', 'noopener,noreferrer');
+          window.open('https://wa.me/923076649600?text=' + msg, '_blank', 'noopener,noreferrer');
         });
       }
       if (saveSongHtmlBtn) {
@@ -2102,10 +2065,18 @@
         } catch (e) {}
       }
 
+      let pauseAmbientUntil = 0;
+      function pauseAmbientBriefly(ms) {
+        const until = performance.now() + (ms || 900);
+        if (until > pauseAmbientUntil) pauseAmbientUntil = until;
+      }
+
       function triggerPartyBlast(cx, cy) {
+        pauseAmbientBriefly(950);
         playRoyalChime();
         const colors = ['#d4af37', '#fff3c4', '#1f4978', '#f43f5e', '#fbbf24'];
-        for (let i = 0; i < 65; i++) {
+        const blastCount = window.innerWidth < 768 ? 36 : 55;
+        for (let i = 0; i < blastCount; i++) {
           const ang = Math.random() * Math.PI * 2;
           const spd = 2.5 + Math.random() * 6.5;
           confettiPieces.push({
@@ -2142,6 +2113,7 @@
         }
         function animateSilkTo(target) {
           cancelAnimationFrame(sAnim);
+          pauseAmbientBriefly(850);
           function step() {
             const diff = target - sProg;
             if (Math.abs(diff) < 0.005) { setSilkProgress(target); return; }
@@ -2159,6 +2131,7 @@
           });
           window.addEventListener('pointermove', e => {
             if (!sDragging) return;
+            pauseAmbientBriefly(350);
             setSilkProgress(sStartProg + (e.clientY - sStartY) / 230);
           });
           window.addEventListener('pointerup', () => {
@@ -2343,7 +2316,8 @@
       }
 
       function animateAllParticles(now) {
-        if (ambCtx && ambCanvas) {
+        const frameNow = now || performance.now();
+        if (ambCtx && ambCanvas && frameNow >= pauseAmbientUntil) {
           ambCtx.clearRect(0, 0, ambCanvas.width, ambCanvas.height);
 
           if (FX_FLAGS.fireworks) {
@@ -2915,6 +2889,7 @@
           const y = ((clientY - rect.top) / rect.height) * h;
           hCtx.globalCompositeOperation = 'destination-out';
           hCtx.beginPath(); hCtx.arc(x, y, 26, 0, Math.PI * 2); hCtx.fill();
+          pauseAmbientBriefly(400);
           scratchCheckTick++;
           if (scratchCheckTick % 5 !== 0) return;
           const curData = hCtx.getImageData(0, 0, w, h).data;
@@ -3205,7 +3180,7 @@
       if (rsvpModalBg) rsvpModalBg.addEventListener('click', e => { if (e.target === rsvpModalBg) rsvpModalBg.classList.remove('open'); });
 
       function sendRsvpDispatch(name, phone, count, via, meal, song, kids, msg) {
-        if (IS_DEMO) { showCardToast('RSVP locked in Demo — Contact ModusCraftStudio to unlock'); return; }
+        if (IS_DEMO) { showCardToast('Live Demo: Custom RSVP & meal tracking are activated on order delivery 💌'); return; }
         let plainMsg = 'Wedding RSVP — Victoria & Oliver (20 December 2026)\nGuest: ' + name + '\nResponse: ' + count;
         if (kids) plainMsg += '\nChildren: ' + kids;
         if (meal) plainMsg += '\nDietary / Meal: ' + meal;
